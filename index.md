@@ -32,7 +32,11 @@
 
 | 開催月 | テーマ |
 | :-- | :-- |
-| 2026/11/25<br/>17:00- | KubeCon+CloudNativeCon Japan 2026 の報告 |
+| 2027/3 | Hot Chips2026報告(2) |
+| 2027/2 | Hot Chips2026報告(1) |
+| 2027/1 | SC26（Super Computing）報告 |
+| 2026/12 | 冬季休業に伴う非開催 |
+| 2026/11 | KubeCon+CloudNativeCon Japan 2026 の報告 |
 | 2026/10 | FMS(the Future of Memory and Storage) の報告|
 | 2026/9 | Revisiting Memory Swapping for Big-Memory Applications |
 | 2026/8 | 夏季休業に伴う非開催 |
